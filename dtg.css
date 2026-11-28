@@ -1,4 +1,4 @@
-/* 1. Сброс стандартных отступов браузера */
+
 * {
     box-sizing: border-box;
     margin: 0;
@@ -10,20 +10,41 @@ body {
     background-color: #f4f6f9;
     color: #333;
 }
-
-/* 2. Главный контейнер: ставит панель и контент рядом */
+h1 {
+    color: #fff;
+    font-family: Jazzy, cursive;
+    text-align: center;
+    margin-bottom: 20px;
+}
+h3 {
+    color: #fff;
+    font-family: Jazzy, cursive;
+    text-align: center;
+    margin-bottom: 70px;
+}
+.foto {
+    display: flex;
+    align-items: flex-start;
+    gap: 20px;
+}
+.center-img{
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+}
 .wrapper {
+    background-color: #522e2e;
     display: flex;
     min-height: 100vh;
 }
 
-/* 3. Боковая панель навигации */
+
 .sidebar {
     width: 240px;
     flex-shrink: 0;
-    background-color: #1e293b;
+    background-color: #310305;
     color: #fff;
-    padding: 25px 15px;
+    padding: 25px 35px;
     display: flex;
     flex-direction: column;
     gap: 10px;
@@ -43,9 +64,16 @@ body {
     background-color: #334155;
     color: #fff;
 }
+p {
+    font-family: Baloo, cursive;
+    color: #e3d6d6;
+    font-size: 16px;
+    line-height: 1.6;
+    margin-bottom: 15px;
+}
 
-/* 4. Основной блок: занимает 100% оставшегося места */
 .main-content {
+    
     flex: 1;
     padding: 35px;
 }             
