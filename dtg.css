@@ -1,0 +1,51 @@
+/* 1. Сброс стандартных отступов браузера */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f6f9;
+    color: #333;
+}
+
+/* 2. Главный контейнер: ставит панель и контент рядом */
+.wrapper {
+    display: flex;
+    min-height: 100vh;
+}
+
+/* 3. Боковая панель навигации */
+.sidebar {
+    width: 240px;
+    flex-shrink: 0;
+    background-color: #1e293b;
+    color: #fff;
+    padding: 25px 15px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+/* Стили для ссылок внутри панели */
+.sidebar a {
+    color: #cbd5e1;
+    text-decoration: none;
+    padding: 12px 15px;
+    border-radius: 6px;
+    transition: 0.2s;
+}
+
+.sidebar a:hover,
+.sidebar a.active {
+    background-color: #334155;
+    color: #fff;
+}
+
+/* 4. Основной блок: занимает 100% оставшегося места */
+.main-content {
+    flex: 1;
+    padding: 35px;
+}
